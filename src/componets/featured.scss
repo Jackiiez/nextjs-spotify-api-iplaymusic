@@ -1,0 +1,19 @@
+.card{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+        text-decoration: none;
+}
+.cards{
+        text-decoration: none;
+}
+.card__div, .placeholder{
+        grid-area: 1 / 1;
+    text-decoration: none;
+    margin: 0 auto;
+    text-align: center;
+}
+.card__div p, .card__div h2{
+    color: white;
+    
+}

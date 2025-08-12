@@ -1,0 +1,21 @@
+
+.header-ul{
+        display: grid
+;
+    grid-auto-flow: column;
+    list-style: none;
+    justify-content: space-evenly;
+    padding: 0;
+    margin-top: 10%;
+
+}
+
+.General-heading{
+        text-align: start;
+    margin-left: 19%;
+}
+.header-ul-a{
+    color: black;
+        border: none;
+    background: none;
+}
